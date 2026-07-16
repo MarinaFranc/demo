@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<suite name="HRM">
+
+       
+        
+  <test name="User Login Module ">
+   <parameter name="URL" value="www.rahulshetty.com"/>
+        <parameter name="APIKEY" value="12345"/>
+ 
+    <classes>    
+     <class name="test.Login"/> 
+      </classes>
+      </test>
+    
+ </suite>

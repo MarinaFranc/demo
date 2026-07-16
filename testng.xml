@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<suite name="BANKING" thread-count="2" parallel="tests">
+
+    <listeners>
+        <listener class-name="test.Listener"/>
+    </listeners>
+
+    <parameter name="URL" value="www.rahulshetty.com"/>
+  
+    <test name="Car Loan">
+        <classes>    
+            <class name="test.day1"/> 
+        </classes>
+    </test>
+      
+    <test name="Homeloan">
+        <classes>
+            <class name="test.day2">
+                <methods>
+                    <exclude name="method4"/>
+                </methods>
+            </class>
+        </classes> 
+    </test>
+      
+    <test name="Personal Loan"> 
+        <classes>
+            <class name="test.day3">
+                <methods>
+                    <include name="office.*"/> 
+                </methods>
+            </class>
+        </classes>
+    </test>
+    
+</suite>

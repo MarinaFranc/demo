@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<suite name="BANKING">
+
+        <parameter name="URL" value="www.rahulshetty.com"/>
+        
+  <test name="Car Loan ">
+  
+ 
+    <classes>    
+     <class name="test.day1"/> 
+      </classes>
+      </test>
+    
+ </suite>
